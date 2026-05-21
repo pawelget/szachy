@@ -1,0 +1,368 @@
+{
+  "timer": {
+    "whiteTime": 48,
+    "blackTime": 58,
+    "isWhiteActive": false
+  },
+  "board": {
+    "pieces": [
+      [
+        {
+          "PositionX": 0,
+          "PositionY": 0,
+          "color": "BLACK",
+          "value": 5,
+          "signature": "r",
+          "type": "Rook",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 0,
+          "PositionY": 1,
+          "color": "BLACK",
+          "value": 3,
+          "signature": "n",
+          "type": "Knight",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 0,
+          "PositionY": 2,
+          "color": "BLACK",
+          "value": 3,
+          "signature": "b",
+          "type": "Bishop",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 0,
+          "PositionY": 3,
+          "color": "BLACK",
+          "value": 9,
+          "signature": "q",
+          "type": "Queen",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 0,
+          "PositionY": 4,
+          "color": "BLACK",
+          "value": 0,
+          "signature": "k",
+          "type": "King",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 0,
+          "PositionY": 5,
+          "color": "BLACK",
+          "value": 3,
+          "signature": "b",
+          "type": "Bishop",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 0,
+          "PositionY": 6,
+          "color": "BLACK",
+          "value": 3,
+          "signature": "n",
+          "type": "Knight",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 0,
+          "PositionY": 7,
+          "color": "BLACK",
+          "value": 5,
+          "signature": "r",
+          "type": "Rook",
+          "hasMoved": false
+        }
+      ],
+      [
+        {
+          "PositionX": 1,
+          "PositionY": 0,
+          "color": "BLACK",
+          "value": 1,
+          "signature": "p",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 1,
+          "PositionY": 1,
+          "color": "BLACK",
+          "value": 1,
+          "signature": "p",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 1,
+          "PositionY": 2,
+          "color": "BLACK",
+          "value": 1,
+          "signature": "p",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 1,
+          "PositionY": 3,
+          "color": "BLACK",
+          "value": 1,
+          "signature": "p",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 1,
+          "PositionY": 4,
+          "color": "BLACK",
+          "value": 1,
+          "signature": "p",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 1,
+          "PositionY": 5,
+          "color": "BLACK",
+          "value": 1,
+          "signature": "p",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 1,
+          "PositionY": 6,
+          "color": "BLACK",
+          "value": 1,
+          "signature": "p",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 1,
+          "PositionY": 7,
+          "color": "BLACK",
+          "value": 1,
+          "signature": "p",
+          "type": "Pawn",
+          "hasMoved": false
+        }
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        {
+          "PositionX": 5,
+          "PositionY": 0,
+          "color": "WHITE",
+          "value": 1,
+          "signature": "P",
+          "type": "Pawn",
+          "hasMoved": true
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        {
+          "PositionX": 6,
+          "PositionY": 1,
+          "color": "WHITE",
+          "value": 1,
+          "signature": "P",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 6,
+          "PositionY": 2,
+          "color": "WHITE",
+          "value": 1,
+          "signature": "P",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 6,
+          "PositionY": 3,
+          "color": "WHITE",
+          "value": 1,
+          "signature": "P",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 6,
+          "PositionY": 4,
+          "color": "WHITE",
+          "value": 1,
+          "signature": "P",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 6,
+          "PositionY": 5,
+          "color": "WHITE",
+          "value": 1,
+          "signature": "P",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 6,
+          "PositionY": 6,
+          "color": "WHITE",
+          "value": 1,
+          "signature": "P",
+          "type": "Pawn",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 6,
+          "PositionY": 7,
+          "color": "WHITE",
+          "value": 1,
+          "signature": "P",
+          "type": "Pawn",
+          "hasMoved": false
+        }
+      ],
+      [
+        {
+          "PositionX": 7,
+          "PositionY": 0,
+          "color": "WHITE",
+          "value": 5,
+          "signature": "R",
+          "type": "Rook",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 7,
+          "PositionY": 1,
+          "color": "WHITE",
+          "value": 3,
+          "signature": "N",
+          "type": "Knight",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 7,
+          "PositionY": 2,
+          "color": "WHITE",
+          "value": 3,
+          "signature": "B",
+          "type": "Bishop",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 7,
+          "PositionY": 3,
+          "color": "WHITE",
+          "value": 9,
+          "signature": "Q",
+          "type": "Queen",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 7,
+          "PositionY": 4,
+          "color": "WHITE",
+          "value": 0,
+          "signature": "K",
+          "type": "King",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 7,
+          "PositionY": 5,
+          "color": "WHITE",
+          "value": 3,
+          "signature": "B",
+          "type": "Bishop",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 7,
+          "PositionY": 6,
+          "color": "WHITE",
+          "value": 3,
+          "signature": "N",
+          "type": "Knight",
+          "hasMoved": false
+        },
+        {
+          "PositionX": 7,
+          "PositionY": 7,
+          "color": "WHITE",
+          "value": 5,
+          "signature": "R",
+          "type": "Rook",
+          "hasMoved": false
+        }
+      ]
+    ],
+    "gameOver": false,
+    "fiftyMoveCounter": 0
+  },
+  "moveHistory": [
+    {
+      "startX": 6,
+      "startY": 0,
+      "endX": 5,
+      "endY": 0,
+      "movedPiece": {
+        "PositionX": 5,
+        "PositionY": 0,
+        "color": "WHITE",
+        "value": 1,
+        "signature": "P",
+        "type": "Pawn",
+        "hasMoved": true
+      },
+      "type": "NORMAL"
+    }
+  ],
+  "currentPlayer": "BLACK"
+}
